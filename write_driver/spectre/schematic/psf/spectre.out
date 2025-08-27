@@ -1,0 +1,269 @@
+
+Spectre (R) Circuit Simulator
+Version 20.1.0.231.isr6 64bit -- 2 May 2021
+Copyright (C) 1989-2021 Cadence Design Systems, Inc. All rights reserved worldwide. Cadence and Spectre are registered trademarks of Cadence Design Systems, Inc. All others are the property of their respective holders.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
+
+User: ee31152   Host: c2s.iitp.ac.in   HostID: C0A0708   PID: 12766
+Memory  available: 58.6370 GB  physical: 67.2907 GB
+Linux   : Red Hat Enterprise Linux Server release 7.9 (Maipo)
+CPU Type: Intel(R) Xeon(R) CPU E5-1607 v3 @ 3.10GHz
+All processors running at 3100.0 MHz
+        Socket: Processors
+        0:       0,  1,  2,  3
+        
+System load averages (1min, 5min, 15min) : 0.8 %, 0.8 %, 1.2 %
+HPC is enabled
+
+
+Simulating `input.scs' on c2s.iitp.ac.in at 3:13:19 PM, Sun Apr 6, 2025 (process id: 12766).
+Current working directory: /home/ee31152/simulation/write_driver/spectre/schematic/netlist
+Command line:
+    /home/install/SPECTRE201/tools/bin/spectre -64 input.scs +escchars  \
+        +log ../psf/spectre.out -format psfxl -raw ../psf +aps  \
+        +lqtimeout 900 -maxw 5 -maxn 5 -env ade
+
+Licensing Information:
+[15:13:19.006049] Configured Lic search path (20.02-p002): 5280@14.139.1.126
+
+Licensing Information:
+[15:13:23.100160] Periodic Lic check successful
+
+Loading /home/install/SPECTRE201/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
+Loading /home/install/SPECTRE201/tools.lnx86/cmi/lib/64bit/5.0/libphilips_o_sh.so ...
+Loading /home/install/SPECTRE201/tools.lnx86/cmi/lib/64bit/5.0/libphilips_sh.so ...
+Loading /home/install/SPECTRE201/tools.lnx86/cmi/lib/64bit/5.0/libsparam_sh.so ...
+Loading /home/install/SPECTRE201/tools.lnx86/cmi/lib/64bit/5.0/libstmodels_sh.so ...
+Reading file:  /home/ee31152/simulation/write_driver/spectre/schematic/netlist/input.scs
+Reading file:  /home/install/SPECTRE201/tools.lnx86/spectre/etc/configs/spectre.cfg
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/gpdk.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/mos25gen.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/nmos1.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/pmos1.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/resistor.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/capacitor.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/diode.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/bipolar.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/rfmos.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/xjvar_nf36.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/mcxjvar_w40.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/snacapacitor.scs
+Reading file:  /home/install/FOUNDRY/analog/180nm/models/spectre/cmodel.scs
+Time for NDB Parsing: CPU = 85.865 ms, elapsed = 3.64469 s.
+Time accumulated: CPU = 167.842 ms, elapsed = 3.6447 s.
+Peak resident memory used = 70.8 Mbytes.
+
+Time for Elaboration: CPU = 20.715 ms, elapsed = 20.7181 ms.
+Time accumulated: CPU = 188.687 ms, elapsed = 3.66554 s.
+Peak resident memory used = 77.9 Mbytes.
+
+
+Warning from spectre during hierarchy flattening.
+    WARNING (SPECTRE-17101): The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
+
+
+Time for EDB Visiting: CPU = 1.052 ms, elapsed = 1.05309 ms.
+Time accumulated: CPU = 189.883 ms, elapsed = 3.66674 s.
+Peak resident memory used = 78.8 Mbytes.
+
+
+Notice from spectre during initial setup.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Global user options:
+         psfversion = 1.4.0
+            vabstol = 1e-06
+            iabstol = 1e-12
+               temp = 27
+               gmin = 1e-12
+             rforce = 1
+           maxnotes = 5
+           maxwarns = 5
+             digits = 5
+               cols = 80
+             pivrel = 0.001
+           sensfile = ../psf/sens.output
+     checklimitdest = psf
+               save = allpub
+             reltol = 0.001
+               tnom = 27
+             scalem = 1
+              scale = 1
+
+Scoped user options:
+
+Circuit inventory:
+              nodes 11
+            bsim3v3 12    
+            vsource 3     
+
+Analysis and control statement inventory:
+               info 7     
+               tran 1     
+
+Output statements:
+             .probe 0     
+           .measure 0     
+               save 0     
+
+
+Notice from spectre during initial setup.
+    APS enabled.
+
+Time for parsing: CPU = 2.796 ms, elapsed = 7.08389 ms.
+Time accumulated: CPU = 192.796 ms, elapsed = 3.67394 s.
+Peak resident memory used = 80.1 Mbytes.
+
+~~~~~~~~~~~~~~~~~~~~~~
+Pre-Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+
+*************************************************
+Transient Analysis `tran': time = (0 s -> 200 ns)
+*************************************************
+
+Notice from spectre during IC analysis, during transient analysis `tran'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(net2) = -443.356 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+DC simulation time: CPU = 959 us, elapsed = 958.92 us.
+
+Opening the PSFXL file ../psf/tran.tran.tran ...
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 200 ns
+    step = 200 ps
+    maxstep = 4 ns
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 1e-03
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+    rabsshort = 1 mOhm
+
+
+Notice from spectre during transient analysis `tran'.
+    Multithreading is disabled due to the size of the design being too small.
+
+
+Output and IC/nodeset summary:
+                 save   3       (current)
+                 save   11      (voltage)
+
+
+Notice from spectre at time = 2.22797 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node net7.
+Notice from spectre at time = 3.63898 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node net7.
+Notice from spectre at time = 5.05 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node net7.
+
+    tran: time = 5.05 ns     (2.52 %), step = 1.411 ns     (706 m%)
+
+Notice from spectre at time = 6.41516 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node V0:p.
+Notice from spectre at time = 7.58707 ns during transient analysis `tran'.
+    Found trapezoidal ringing on node V0:p.
+        Further occurrences of this notice will be suppressed.
+
+    tran: time = 15.05 ns    (7.52 %), step = 1.662 ns     (831 m%)
+    tran: time = 25.05 ns    (12.5 %), step = 1.662 ns     (831 m%)
+    tran: time = 35.05 ns    (17.5 %), step = 1.342 ns     (671 m%)
+    tran: time = 45.05 ns    (22.5 %), step = 915.4 ps     (458 m%)
+    tran: time = 55.05 ns    (27.5 %), step = 1.407 ns     (703 m%)
+    tran: time = 65.05 ns    (32.5 %), step = 1.386 ns     (693 m%)
+    tran: time = 75.05 ns    (37.5 %), step = 1.386 ns     (693 m%)
+    tran: time = 85.05 ns    (42.5 %), step = 926.8 ps     (463 m%)
+    tran: time = 95.05 ns    (47.5 %), step = 916.1 ps     (458 m%)
+    tran: time = 105.1 ns    (52.5 %), step = 1.407 ns     (703 m%)
+    tran: time = 115.1 ns    (57.5 %), step = 1.386 ns     (693 m%)
+    tran: time = 125.1 ns    (62.5 %), step = 1.386 ns     (693 m%)
+    tran: time = 135.1 ns    (67.5 %), step = 926.8 ps     (463 m%)
+    tran: time = 145.1 ns    (72.5 %), step = 916.1 ps     (458 m%)
+    tran: time = 155.1 ns    (77.5 %), step = 1.407 ns     (703 m%)
+    tran: time = 165.1 ns    (82.5 %), step = 1.386 ns     (693 m%)
+    tran: time = 175.1 ns    (87.5 %), step = 1.386 ns     (693 m%)
+    tran: time = 185.1 ns    (92.5 %), step = 926.8 ps     (463 m%)
+    tran: time = 195.1 ns    (97.5 %), step = 916.1 ps     (458 m%)
+Number of accepted tran steps =             1570
+
+Notice from spectre during transient analysis `tran'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+
+Maximum value achieved for any signal of each quantity: 
+V: V(BLB) = 2.511 V
+I: I(V0:p) = 555.9 uA
+If your circuit contains signals of the same quantity that are vastly different in size (such as high voltage circuitry combined with low voltage control circuitry), you should consider specifying global option `bin_relref=yes'.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Post-Transient Simulation Summary
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   -   To further speed up simulation, consider
+          add ++aps on command line
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+During simulation, the CPU load for active processors is :
+         0 (1.9 %)       2 (6.7 %)      
+        Total: 9.7%
+Initial condition solution time: CPU = 1.013 ms, elapsed = 1.01399 ms.
+Intrinsic tran analysis time:    CPU = 109.022 ms, elapsed = 110.523 ms.
+Total time required for tran analysis `tran': CPU = 112.145 ms, elapsed = 113.643 ms.
+Time accumulated: CPU = 310.414 ms, elapsed = 3.79306 s.
+Peak resident memory used = 84.1 Mbytes.
+
+
+Notice from spectre.
+    95 notices suppressed.
+
+finalTimeOP: writing operating point information to rawfile.
+
+Opening the PSF file ../psf/finalTimeOP.info ...
+modelParameter: writing model parameter values to rawfile.
+
+Opening the PSF file ../psf/modelParameter.info ...
+element: writing instance parameter values to rawfile.
+
+Opening the PSF file ../psf/element.info ...
+outputParameter: writing output parameter values to rawfile.
+
+Opening the PSF file ../psf/outputParameter.info ...
+designParamVals: writing netlist parameters to rawfile.
+
+Opening the PSFASCII file ../psf/designParamVals.info ...
+primitives: writing primitives to rawfile.
+
+Opening the PSFASCII file ../psf/primitives.info.primitives ...
+subckts: writing subcircuits to rawfile.
+
+Opening the PSFASCII file ../psf/subckts.info.subckts ...
+Licensing Information:
+Lic Summary:
+[15:13:23.336816] Cdslmd servers:5280@14.139.1.126
+[15:13:23.336841] Feature usage summary:
+[15:13:23.336842] Virtuoso_Multi_mode_Simulation
+
+
+Aggregate audit (3:13:23 PM, Sun Apr 6, 2025):
+Time used: CPU = 323 ms, elapsed = 3.82 s, util. = 8.46%.
+Time spent in licensing: elapsed = 2.16 s, percentage of total = 56.5%.
+Peak memory used = 85.3 Mbytes.
+Simulation started at: 3:13:19 PM, Sun Apr 6, 2025, ended at: 3:13:23 PM, Sun Apr 6, 2025, with elapsed time (wall clock): 3.82 s.
+spectre completes with 0 errors, 1 warning, and 12 notices.

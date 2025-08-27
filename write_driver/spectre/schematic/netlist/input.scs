@@ -1,0 +1,53 @@
+// Generated for: spectre
+// Generated on: Apr  6 15:13:18 2025
+// Design library name: Lab_Project
+// Design cell name: write_driver
+// Design view name: schematic
+simulator lang=spectre
+global 0 vdd!
+include "/home/install/FOUNDRY/analog/180nm/models/spectre/gpdk.scs" section=stat
+
+// Library name: Lab_Project
+// Cell name: write_driver
+// View name: schematic
+V2 (DATA 0) vsource type=pulse val0=0 val1=1.8 period=10n width=5n
+V1 (WE 0) vsource type=pulse val0=0 val1=1.8 period=50n width=25n
+V0 (vdd! 0) vsource dc=1.8 type=dc
+NM7 (net5 WE 0 0) nmos1 w=(1u) l=180n as=600f ad=600f ps=3.2u pd=3.2u \
+        m=(1)*(1)
+NM6 (BL net3 net5 net5) nmos1 w=(1u) l=180n as=600f ad=600f ps=3.2u \
+        pd=3.2u m=(1)*(1)
+NM5 (net7 WE 0 0) nmos1 w=(1u) l=180n as=600f ad=600f ps=3.2u pd=3.2u \
+        m=(1)*(1)
+NM1 (net3 DATA 0 0) nmos1 w=(1u) l=180n as=600f ad=600f ps=3.2u pd=3.2u \
+        m=(1)*(1)
+NM3 (BLB DATA net7 net7) nmos1 w=(1u) l=180n as=600f ad=600f ps=3.2u \
+        pd=3.2u m=(1)*(1)
+NM0 (net6 WE 0 0) nmos1 w=(1u) l=180n as=600f ad=600f ps=3.2u pd=3.2u \
+        m=(1)*(1)
+PM10 (net4 net6 vdd! vdd!) pmos1 w=(2u) l=180n as=1.2p ad=1.2p ps=5.2u \
+        pd=5.2u m=(1)*(1)
+PM9 (BL net3 net2 net2) pmos1 w=(2u) l=180n as=1.2p ad=1.2p ps=5.2u \
+        pd=5.2u m=(1)*(1)
+PM7 (net2 net6 vdd! vdd!) pmos1 w=(2u) l=180n as=1.2p ad=1.2p ps=5.2u \
+        pd=5.2u m=(1)*(1)
+PM6 (BLB DATA net4 net4) pmos1 w=(2u) l=180n as=1.2p ad=1.2p ps=5.2u \
+        pd=5.2u m=(1)*(1)
+PM1 (net3 DATA vdd! vdd!) pmos1 w=(2u) l=180n as=1.2p ad=1.2p ps=5.2u \
+        pd=5.2u m=(1)*(1)
+PM0 (net6 WE vdd! vdd!) pmos1 w=(2u) l=180n as=1.2p ad=1.2p ps=5.2u \
+        pd=5.2u m=(1)*(1)
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+tran tran stop=200n write="spectre.ic" writefinal="spectre.fc" \
+    annotate=status maxiters=5 
+finalTimeOP info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

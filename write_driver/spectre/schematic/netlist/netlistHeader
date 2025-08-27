@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Apr  6 15:13:18 2025
+// Design library name: Lab_Project
+// Design cell name: write_driver
+// Design view name: schematic
+simulator lang=spectre
+global 0 vdd!

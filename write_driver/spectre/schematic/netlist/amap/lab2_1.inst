@@ -1,0 +1,7 @@
+HEADER
+"PSFversion" "1.00"
+"PM0n" "gpdk180_pmos_spectre"
+"NM0n" "gpdk180_nmos_spectre"
+"V0n" "analogLib_vdc_spectre"
+"Inv" ":1v"
+"OUTv" ":2v"

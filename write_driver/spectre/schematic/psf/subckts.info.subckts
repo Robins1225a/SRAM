@@ -1,0 +1,121 @@
+HEADER
+"PSFversion" "1.00"
+"simulator" "spectre"
+"version" "20.1.0.231.isr6"
+"date" "3:13:23 PM, Sun Apr 6, 2025"
+"design" "// Generated for: spectre"
+"analysis type" "info.subckts"
+"analysis name" "subckts"
+"analysis description" "Circuit Information"
+"xVecSorted" "unknown"
+"tolerance.relative" 0.00100000
+TYPE
+"subckt" STRUCT(
+"subckt_params" STRING *
+"subckt_terminals" STRING *
+"subckt_instances" STRING *
+) PROP(
+"key" "sub"
+)
+VALUE
+"gpdk180_m2res" "subckt" (
+""
+""
+""
+)
+"xjvar_nf36" "subckt" (
+""
+""
+""
+)
+"cmodel" "subckt" (
+""
+""
+""
+)
+"gpdk180_pplusres" "subckt" (
+""
+""
+""
+)
+"pmos_rf" "subckt" (
+""
+""
+""
+)
+"gpdk180_m3res" "subckt" (
+""
+""
+""
+)
+"nmos_rf" "subckt" (
+""
+""
+""
+)
+"gpdk180_nwellres" "subckt" (
+""
+""
+""
+)
+"nmos1" "subckt" (
+"ad as pd region w ps l"
+"D G S B"
+"NM7 NM6 NM5 NM1 NM3 NM0"
+)
+"xjvar_w40" "subckt" (
+""
+""
+""
+)
+"gpdk180_nplusres" "subckt" (
+""
+""
+""
+)
+"gpdk180_m6res" "subckt" (
+""
+""
+""
+)
+"gpdk180_m4res" "subckt" (
+""
+""
+""
+)
+"pmos1" "subckt" (
+"ad as pd region w ps l"
+"D G S B"
+"PM10 PM9 PM7 PM6 PM1 PM0"
+)
+"gpdk180_polyres" "subckt" (
+""
+""
+""
+)
+"snacapacitor" "subckt" (
+""
+""
+""
+)
+"gpdk180_polyhres" "subckt" (
+""
+""
+""
+)
+"mimcap" "subckt" (
+""
+""
+""
+)
+"gpdk180_m5res" "subckt" (
+""
+""
+""
+)
+"gpdk180_m1res" "subckt" (
+""
+""
+""
+)
+END

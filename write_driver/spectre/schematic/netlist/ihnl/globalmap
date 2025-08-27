@@ -1,0 +1,11 @@
+CADENCE IHNL11140
+$model
+Lab_Project/write_driver/schematic write_driver
+Rupesh&robins/lab2_1/schematic lab2_1
+$endmodel
+$net
+gnd! 0
+vdd! vdd!
+$endnet
+$param
+$endparam
